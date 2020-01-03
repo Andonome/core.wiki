@@ -12,3 +12,8 @@
 - [Side Quests](gt/sq)
 - [Character Creation](gt/starting_characters)
 
+# Rants
+
+- [Faff in Games](gen/faff)
+- [Why Systems Matter](gen/systems)
+
