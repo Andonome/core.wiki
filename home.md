@@ -1,6 +1,14 @@
+# Development
 
-# Contents
+- [Starting with Latex and Git](dev/startup)
+- [Layout](dev/format)
+- [How monsters work](dev/new_books)
+- [Making new books](dev/new_books)
 
-- [Getting Started](./dev/startup)
-- [Combat](./gt/Combat)
-- [Magic](./mg/Magic)
+# Game Theory
+
+- [Fate Points](gt/fp)
+- [Magic](gt/magic)
+- [Side Quests](gt/sq)
+- [Character Creation](gt/starting_characters)
+
