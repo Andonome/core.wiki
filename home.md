@@ -4,7 +4,7 @@ A quickstart guide to Latex and notes on how the books are laid out:
 
 - [Starting with Latex and Git](dev/startup)
 - [Layout](dev/format)
-- [How monsters work](dev/new_books)
+- [How monsters work](dev/random_elf)
 - [Making new books](dev/new_books)
 
 # Game Theory
