@@ -2,7 +2,8 @@
 
 I'm an impatient player and a very impatient GM.  When designing games, I wanted a metric of how long a turn would take, based on the mechanics.  Here's the results:
 
-**Adding stats** together happens in all RPGs.  In D&D you add your hit-bonus to any weapon bonus.  In WoD you add Dexterity to Melee. There are two types of additions - standard additions and unique additions. A standard addition is an addition that the player does constantly - if your 3rd level fighter has a to-hit score of +3 and a +1 sword, then you know that for the rest of the adventure your total score is +4, so that'll count as an *A* once, not two a's for the two additions.  Add that to the die-roll and you have your result. We'll mark additions as an *A* Unique additions we'll mark with a 'u'; those are the additions which change, e.g. a wound penalty or a bonus to hit from a spell your priest cast.
+**Adding stats** together happens in all RPGs.  In D&D you add your hit-bonus to any weapon bonus.  In WoD you add Dexterity to Melee. There are two types of additions - standard additions and unique additions. A standard addition is an addition that the player does constantly - if your 3rd level fighter has a to-hit score of +3 and a +1 sword, then you know that for the rest of the adventure your total score is +4, so that'll count as an *A* once, not two a's for the two additions.  Add that to the die-roll and you have your result.
+We'll mark additions as an *A* Unique additions we'll mark with a 'U'; those are the additions which change, e.g. a wound penalty or a bonus to hit from a spell your priest cast.
 
 A standard addition can happen faster than unique addition, so I'll arbitrarily designate the standard addition *A* as 1 'faff point' and the unique addition *U* as 2 'faff points'.
 
@@ -29,7 +30,7 @@ We'll need to know how long combat last after that, so I'll use `[ Average HP / 
 ### Fast Combat
 Let's have a look at D&D's 3rd Ed.: The shortest pluasible example of combat would be two characters rolling for Initiative (*D*), adding the initiative bonus (*A*), recording the initiative (*R*), rolling for attack (*D*), then adding the attack bonus (*A*).  Finally, one misses and the other hits, then rolls for Damage (*D*).
 
-	`(2*D* +  2*A* + *R*) + (3*D* + 2*A* + *R*) = 13`
+> (2*D* +  2*A* + *R*) + (3*D* + 2*A* + *R*) = 13
 
 The total number of rounds here is 1.
 
