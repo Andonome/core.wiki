@@ -2,7 +2,7 @@ If you want to make your own Side Quests, adventures, or whatever, it's pretty s
 
 1. Make a new Git.
 2. Add the 'preamble.tex' and 'monsters.tex' files.
-3. Apply GPL.
+3. Apply Gnu Public Licence.
 
 Done.
 
