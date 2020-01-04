@@ -15,16 +15,18 @@ Previously, games have had a number of ways of dealing with damage.
 
 **White Wolf** ignored these problems by having most damage heal instantly, and some rare damage healing slowly.  It's a good tactic for supernatural creatures, but not appropriate for this kind of fantasy.
 
-The solution here is Fate Points.  They allow characters to take wounds with them throughout encounters, without the persistent danger of immediate death.  Someone with 7 HP and 11 FP can take up to 18 Damage before death.  If the character loses 4 HP - a serious wound - the character can later heal Fate Points, and can then take up to 14 Damage before death.  This clearly signals that the original wound is important throughout the rest of the story, but the wound does not stop any character participating.  In fact if characters retreat at appropriate junctures, they could easily get wounded and come close to death multiple times during any adventure.
+**No Damage** was the solution for a number of RPGs, but this leaves the problem that once PCs are damaged - as dramatic as this is - they're incapacitated for the rest of the game.
+Even those systems without wound penalties leave characters on the verge of death, and the sensible solution is not to play, meaning that the sensible solution isn't fun.
 
-Having Fate Points heal also means that players never have to feel that healing is unrealistic.
+# Proposed Solution
+
+The solution here is Fate Points. They allow characters to take wounds with them throughout encounters, without the persistent danger of immediate death.  Someone with 7 HP and 11 FP can take up to 18 Damage before death.  If the character takes 14 Damage, they go down to 4 HP.
+They can later heal the 11 Fate Points, and can take up to 15 points of Damage before death.  The wound is long-lasting and serious, but the player can play on.  Even characters with a single Hit Point left can have a reasonable expectation of survival.
 
 ## Saving Plot-Important NPCs
 
-Many GMs feel a need to save plot-important NPCs, but this all too often results in overly contrived means of letting them escape.  Giving a few Fate Points to those NPCs gives GMs a fair and understandable mechanic by which to save those plot-important characters.
+Many GMs feel a need to save plot-important NPCs, but this all too often results in overly contrived means of letting them escape.  Giving a few Fate Points to those NPCs gives GMs a fair and understandable mechanic by which to save those plot-important characters, without forcing the decision.
 
-## No Healing Spells
+## Fantasy Cannon
 
 Fantasy literature does not taking healing spells as a given by any means.  By removing healing spells, the scenes from classic tales such as *A Wizard of Earthsea*, or *Lord of the Rings* become something plausible.  Healing Fate Points instead of Hit Points also gives legitimacy to a priest's blessings, even though no in-world effects have taken place.
-
-
