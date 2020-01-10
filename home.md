@@ -1,3 +1,5 @@
+Download the latest copy of the core rules [here](https://www.gitlab.com/FirstBloodRPG/first-blood/pipelines).
+
 # Development
 
 A quickstart guide to Latex and notes on how the books are laid out:
