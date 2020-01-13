@@ -17,6 +17,7 @@ Notes on the game's design.
 - [Magic](gt/magic)
 - [Side Quests](gt/sq)
 - [Character Creation](gt/starting_characters)
+- [XP](gt/xp)
 
 # Rants
 
