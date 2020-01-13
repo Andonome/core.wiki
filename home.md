@@ -18,6 +18,7 @@ Notes on the game's design.
 - [Side Quests](gt/sq)
 - [Character Creation](gt/starting_characters)
 - [XP](gt/xp)
+- [Story Points](gt/stories)
 
 # Rants
 
