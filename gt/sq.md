@@ -1,7 +1,7 @@
 # Main Goals
 
 - Allow GMs to operate with a minimum of preparation.
-- Make sure play can be split into (mostly) very small chunks, so games can begin and end quickly.
+- Make sure play can be split into very small chunks, so games can begin and end quickly.
 - Easy foreshadowing.
 - Easy expansion: campaigns can grow and shrink based on the number of Side Quests running at any given point.
 
