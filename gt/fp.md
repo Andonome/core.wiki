@@ -18,6 +18,16 @@ RPG games have had a number of ways of dealing with damage.
 **No Damage** was the solution for a number of RPGs, but this leaves the problem that once PCs are damaged - as dramatic as this is - they're incapacitated for the rest of the game.
 Even those systems without wound penalties leave characters on the verge of death, and the sensible solution is not to play, meaning that the sensible solution isn't fun.
 
+## Additional Problems with High Hit Points
+
+**You can hear the guards clanking down the stairs once again.**
+
+> Can I climb above the door?  When the captain enters, I'll drop and slit his throat.
+
+**No, he's like 8th level, and your backstab ability isn't high enough.**
+
+Players in this scene are well within their rights to imagine that they *could* kill someone by opening his throat, but the rules prohibit it outright.  Similarly, dragons may be tough, but it's reasonable to imagine that an arrow shot in just the right location could kill one with a single shot.
+
 # Features of the Solution
 
 The solution here is Fate Points. They allow characters to take wounds with them throughout encounters, without the persistent danger of immediate death.  Someone with 7 HP and 11 FP can take up to 18 Damage before death.  If the character takes 14 Damage, they go down to 4 HP.
@@ -29,16 +39,19 @@ Many GMs feel a need to save plot-important NPCs, but this all too often results
 
 ## Fantasy Cannon
 
-Fantasy literature does not taking healing spells as a given by any means.  By removing healing spells, the scenes from classic tales such as *A Wizard of Earthsea*, or *Lord of the Rings* become something plausible.
-Characters can get damaged, yet continue a mission.
+Fantasy literature does not take healing spells as a given by any means.  By removing healing spells, it's once again plausible to have classic herbs-and-bandages healers enter a scene, or to receive a serious wound, yet persevere throughout a dungeon or seige.
+
+## One-Shot Kills
+
+For opponents without Fate Points, one-shot kills once again become possible.  Basilisks are unlikely to be felled quickly due to their thick hide, but with enough damage a character *could* swing and decapitate the creature in a single swipe.
 
 ## Healing Priests
 
 The notion of a divine blessing is retained here, with Fate Points serving as a tangible benefit of the blessing.
+However, priests are no longer necessary, as a full party of nothing but classical warriors, or one consisting only of magic-users, becomes possible again.
 
 ## Fear
 
 It's hard to feel any fear of battle when sitting at the gaming table.  Fear Points can also function as a limited pool of 'courage points'.
 With a full 15 Fate Points, characters have almost no chance of death, but once they reach 0, fleeing the battle, and letting one's companions deal with a problem becomes a tempting solution.
-
 
