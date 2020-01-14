@@ -2,8 +2,7 @@
 
 Many a group like the added character depth and direction that backstories can give.
 However, writing such a backstory isn't everyone's cup of tea.
-
-Players writing their own backstory face the possibility of being hemmed in by the limits of an existing world, or trying to write within those confines without really knowing what they are.
+Players writing their own backstory face the possibility of being hemmed in by the limits of an existing world, or trying to write within those confines without really knowing what those confines are.
 Players might start to wonder at this point how much research they're meant to do, and we haven't even started the game.
 
 Once the game has started, we face the even greater dangers of listening to others' backstories.
@@ -12,7 +11,7 @@ But this tough challenge, given to everyone at the table, means that we're bound
 
 Behind the GM's board, the challenges are far worse.
 This poor soul has to listen to all these stories and amalgamate them into the current campaign, giving life to NPCs the players dreamed up.
-Pressing these stories into the narrative can threaten the overall campaign, and the result is inevitably that the stronger backstory writers of the group get the campaign's spotlight, while the others wander about someone else's history wondering who all these people are.
+Pressing these stories into the narrative can threaten the overall campaign, and the result is inevitably that the stronger backstory writers of the group get the campaign's spotlight, while the other players wander about someone else's history wondering who all these people are.
 
 Finally, when death comes knocking as one party member jumps into the wrong magical portal, the massive efforts of the backstory die quietly and pointlessly, and the process begins again.
 However, *this time* a player is requested to do the accounting work of making a new character while creating backstory prose and trying not to get distracted by the still-active game.
@@ -51,7 +50,7 @@ Players won't write 3 pages about why they hate the undead, just to find the cam
 
 The GM also loses worries about one character's backstory gaining the spotlight all the time.
 Everyone has 5 Story Points, so anyone can spend them as they please.
-And if one player decides to drop the lot on gaining military aid and a language in session 1, while others slowly add their backstory, one point at a time, over the next five sessions, then that's a legitimate choice.
+And if one player decides to drop the lot on gaining military aid and a language in session 1, while others slowly add their backstory, one point at a time, over the next five sessions, then both are legitimate choices.
 
 # Fringe Benfits
 
