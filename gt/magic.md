@@ -14,7 +14,7 @@ Broadly, spell levels should have a number of spells inversely proportional to t
 
 Spells have enhancements for two reasons.  The first is flexibility, and the second is a natural increase in complexity.
 
-The First Blood magic system cannot hope to rival the flexibility of magic systems such as *Mage: The Ascension*, where anything is possible, and spells can be strung together in creative ways.  However, composing spells from a few different pieces allows for at least a little flexibility.
+The BIND magic system cannot hope to rival the flexibility of magic systems such as *Mage: The Ascension*, where anything is possible, and spells can be strung together in creative ways.  However, composing spells from a few different pieces allows for at least a little flexibility.
 
 Enhancements also help scale complexity well.  At first level, someone with Invocation has a simple spell - it goes *pew* and hits the enemy with fire.  At second level, two enhancements are possible.  If the mage takes two rounds to cast the spell then they can either make a massive fireball and hit multiple targets, or can make a super-destructive fireball.  At third level, the last two combinations are instantly possible - fireballs and devastating flame attacks become instant damage spells.  Meanwhile, the two can be strung together to make a *large* and *potent* fireball at +2 Damage, or the mage can summon fire *inside* a target's armour.
 
