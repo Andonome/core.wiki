@@ -13,9 +13,9 @@ A quickstart guide to Latex and notes on how the books are laid out:
 
 Notes on the game's design.
 
+- [Character Creation](gt/starting_characters)
 - [Story Points](gt/stories)
 - [Side Quests](gt/sq)
-- [Character Creation](gt/starting_characters)
 - [Fate Points](gt/fp)
 - [Magic](gt/magic)
 - [XP](gt/xp)

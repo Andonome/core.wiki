@@ -3,13 +3,23 @@
 - Allow GMs to operate with a minimum of preparation.
 - Make sure play can be split into very small chunks, so games can begin and end quickly.
 - Easy foreshadowing.
-- Easy expansion: campaigns can grow and shrink based on the number of Side Quests running at any given point.
+- Make campaigns modular.
 
 # Structure
 
-- Side Quests cannot have a location.  You can tell the PCs a bear attacks them, you cannot tell the PCs that they go to the lake and find a bear there.
-- All location specific details should be kept separate.  If there's something interesting there, the PCs will definitely follow it up and actually go there.
-- Try not to make the end depend upon the start too much.
+Side Quests must be divided into two parts with very different descriptions:
+
+## Locations
+
+Locations must be fairly static, and are usually in non-obvious locations, so the party must seek them out.
+
+## Encounters
+
+Encounters must be something that can happen *to* the players anywhere in their location.
+If the players are in the town, the encounter should be plausible in any area of the town.
+
+# Examples
+
 
 ## Bad Example
 
