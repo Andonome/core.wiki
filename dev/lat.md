@@ -1,3 +1,10 @@
+# How to Take Courage
+
+Don't worry about screwup pushes.
+Just make a new development branch, and push that out.
+If it all goes wrong, we can fix it in post.
+Just don't push to the master unless you know what you're doing.
+
 # How to Fix My Screwups
 
 When I started this project, I made the mistake of writing like this:
