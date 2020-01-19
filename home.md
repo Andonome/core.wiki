@@ -9,6 +9,7 @@ A quickstart guide to Latex and notes on how the books are laid out:
 - [How monsters work](dev/npc)
 - [Making new books](dev/new_books)
 - [Latex and git](dev/lat)
+- [My git workflow](dev/git)
 
 # Game Theory
 
