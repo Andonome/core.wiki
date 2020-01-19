@@ -23,3 +23,9 @@ The config directory's a subtree, so:
 1. No git commit should reference the `config` directory and others.
 1. Attention should be taken to ensure changes there won't adversely affect other projects.
 
+# Openness
+
+It's a small project, so I'll just make everyone a maintainer with full access to everything.
+So you can push to the master branch, but also don't do that unless you know what you're doing.
+If you're unsure, just make a branch and work there.
+I'll sort any mistakes out.
