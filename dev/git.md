@@ -16,6 +16,13 @@ If there are formatting problems, it doesn't matter.
 I clean the `dev` branch and make sure there are no formatting errors, such as wonky tables, or ugly whitespace cause by those tcolorboxes jumping about, then merge to master.
 Once the push goes through the book's automatically compiled in the gitlab pipe.
 
+A few things to check are:
+
+- Display the book two-pages at a time, and flip through evey page to check quickly.
+- Page numbers should be in the correct place for a printable book.
+- Make sure `makeindex main.idx` and `makeglossaries main` have completed.
+- Search the pdf for the string `??`, which shows a missing page reference.
+
 # The Config Subtree
 
 The config directory's a subtree, so:
