@@ -24,6 +24,6 @@ Notes on the game's design.
 
 # Rants
 
+- [On Generic Fantasy Systems](gen/agnosticism)
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
-
