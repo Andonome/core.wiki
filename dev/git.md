@@ -11,6 +11,8 @@ For anything else, I make a branch, then from that branch:
 Sort out problems, then merge from `dev` to the branch.
 If there are formatting problems, it doesn't matter.
 
+Every so often I pretend I'll do spelling corrections on its own branch, but in practice I just do them as I go, and lump them in with other commits.
+
 ## Master Merges
 
 I clean the `dev` branch and make sure there are no formatting errors, such as wonky tables, or ugly whitespace cause by those tcolorboxes jumping about, then merge to master.

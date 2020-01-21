@@ -45,3 +45,8 @@ Git gives you a lot of toys, but beginners will only need a few:
 
 `git push`: push your changes to gitlab, so everyone sees them.
 
+# Queen's English, Old Boy
+
+BIND is written in British English, or at least it should be.
+On occasion I may accidentally slip some covert Scotticisms in.
+I won't pull anyone up about their divergent spelling, but I may unthinkingly correct it.
