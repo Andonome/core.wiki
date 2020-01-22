@@ -10,6 +10,15 @@ Anything dealing with space, such as affecting a number of areas, or making a la
 
 Broadly, spell levels should have a number of spells inversely proportional to their usefulness.  Damaging an enemy is a very useful spell, so Invocation has only a few spells at each level.  Conversely, Aldaron's level 2 has a massive number of spells, most of which will only be useful in a few situations.
 
+# Bundles
+
+Casters get a bunch of spells at each level so that they can have pointless spells.
+Various spells, such as *Tensor's Floating Disk*, or my own *Imbue Soul* don't have much use most of the time.
+Therefore they'll go unused, even when they *could* have been useful in just the right situation.
+Spell bundles allow players to say 'wait, I think I have just the right spell for this', in random situations.
+The memorization ability relies solely on the player's ability to memorize their own spells.
+I'm hoping to expand the spell lists a little so each level comes with a multitude of little spells.
+
 # Enhancements
 
 Spells have enhancements for two reasons.  The first is flexibility, and the second is a natural increase in complexity.
@@ -19,4 +28,5 @@ The BIND magic system cannot hope to rival the flexibility of magic systems such
 Enhancements also help scale complexity well.  At first level, someone with Invocation has a simple spell - it goes *pew* and hits the enemy with fire.  At second level, two enhancements are possible.  If the mage takes two rounds to cast the spell then they can either make a massive fireball and hit multiple targets, or can make a super-destructive fireball.  At third level, the last two combinations are instantly possible - fireballs and devastating flame attacks become instant damage spells.  Meanwhile, the two can be strung together to make a *large* and *potent* fireball at +2 Damage, or the mage can summon fire *inside* a target's armour.
 
 So invocation is easy for a new player, but has a little scope for moving parts and many spells at every level.
+
 
