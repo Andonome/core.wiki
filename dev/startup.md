@@ -8,7 +8,7 @@ If you want to join, but you're not sure how to get started:
 
 > sudo pacman -S texlive-most inkscape git
 
-> git clone www.gitlab.com:andonome/first-blood
+> git clone git@gitlab.com:bindrpg/core.git
 
 <!--
 I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if you can.
@@ -18,9 +18,10 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 
 > sudo apt install texlive-full inkscape git
 
-> git clone www.gitlab.com:andonome/first-blood
+> git clone git@gitlab.com:bindrpg/core.git
 
 ## Windows
+
 This is untested, but I think it runs as follows:
 
 + Download [git](https://git-scm.com/)
@@ -37,13 +38,25 @@ If you have an idea, but you want to show it to someone before committing to it,
 
 Git gives you a lot of toys, but beginners will only need a few:
 
-`git pull`: pull down changes made in this gitlab.
+Make a new branch to play with called 'new'.
 
-`git add -A`: tell git you've made changes.
+> git switch -c new
 
-`git commit`: explain what you did in a few words, e.g. `add new aldaron spell`.
+You can mess around here, making the changes you want.
 
-`git push`: push your changes to gitlab, so everyone sees them.
+Tell git you've made changes:
+
+> git add -A
+
+Explain what you did in a few words, e.g. `add new aldaron spell`.
+
+> git commit
+
+Push your changes to gitlab, so everyone sees them.
+
+> git push origin new
+
+Remember you are pushing your own branch, so replace 'new' with whatever name you gave your branch.
 
 # Queen's English, Old Boy
 
