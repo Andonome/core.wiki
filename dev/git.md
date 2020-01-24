@@ -13,6 +13,11 @@ If there are formatting problems, it doesn't matter.
 
 Every so often I pretend I'll do spelling corrections on its own branch, but in practice I just do them as I go, and lump them in with other commits.
 
+## Text Only
+
+Nothing is to go into the repo except text.
+All images should be svg, as it's parsed as text.
+
 ## Master Merges
 
 I clean the `dev` branch and make sure there are no formatting errors, such as wonky tables, or ugly whitespace cause by those tcolorboxes jumping about, then merge to master.
@@ -25,7 +30,7 @@ A few things to check are:
 - Make sure `makeindex main.idx` and `makeglossaries main` have completed.
 - Search the pdf for the string `??`, which shows a missing page reference.
 
-# The Config Subtree
+## The Config Subtree
 
 The config directory's a subtree, so:
 
@@ -38,3 +43,4 @@ It's a small project, so I'll just make everyone a maintainer with full access t
 So you can push to the master branch, but also don't do that unless you know what you're doing.
 If you're unsure, just make a branch and work there.
 I'll sort any mistakes out.
+
