@@ -1,5 +1,3 @@
-Download the latest copy of the core rules [here](https://gitlab.com/bindrpg/core/pipelines).
-
 # Development
 
 A quickstart guide to Latex and notes on how the books are laid out:
