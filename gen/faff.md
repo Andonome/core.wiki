@@ -37,7 +37,7 @@ The total number of rounds here is 1.
 ### Long Combat
 Next up, a look at a longer round.  Both characters roll for Initiative (*D* + *A* + *R*) move (*R*), roll for attach using a unique Feat (*U*), hit, roll Damage with a unique bonus (*D* + *U* + *R* ), record the Damage (*R*), make two further attacks with a bonus (*D* + *A*), one of which also deal damage, with a bonus (*D* + *A* + *R*).
 
-	`((4*D* + 3*A* + 3*R* + 2*U*) + (*D* + *A* + *R*)) x 2 = 42`
+> ((4*D* + 3*A* + 3*R* + 2*U*) + (*D* + *A* + *R*)) x 2 = 42
 
 Each combatant here has a score of 21, so that's 42 in total.
 
