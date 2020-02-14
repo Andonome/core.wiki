@@ -25,7 +25,7 @@ Once the push goes through the book's automatically compiled in the gitlab pipe.
 
 A few things to check are:
 
-- Display the book two-pages at a time, and flip through evey page to check quickly.
+- Display the book two-pages at a time, and flip through every page to check quickly.
 - Page numbers should be in the correct place for a printable book.
 - Make sure `makeindex main.idx` and `makeglossaries main` have completed.
 - Search the pdf for the string `??`, which shows a missing page reference.
