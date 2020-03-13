@@ -182,3 +182,40 @@ However, in order to make the heading work, that original Side Quest header will
 > \\sidequest{Random Quest}
 > \\stopcontents[City]
 
+# Encounters
+
+To make an encounter table, use the 'encounters' environment.
+It takes on argument - the name of the area.  After, two areas have to be specified.
+
+An encounter table for Neverland with the areas 'Coast' and 'Forest' might look like this:
+
+```
+ \begin{encounters}{Neverland}
+
+         Coast & Forest & Result \\\hline
+         \li & Mermaids. \\
+         \li & Fairy. \\
+         \li \lii Pirates. \\
+         \li \lii Lost boys. \\
+         & \lii Indians. \\
+
+ \end{encounters}
+```
+
+Listed items on the first column get a `\li` marker (which corresponds to the 'Coast' region here)..
+List items in the second column get a `\lii` entry (corresponding to the 'Forest' region).
+
+List items not appearing in a region should get a simple '\&'.
+
+The output will produce a table like this:
+
+| Coast | Forest | Result |
+|:------|:-------|:-------|
+| 18    |        | Mermaids|
+| 17    |        | Fairy  |
+| 16    |   18   | Pirates |
+| 15    |   17   | Lost boys|
+|       |   16   | Indians|
+
+The top entry in the list will start at 18, and count down each time a new list item appears.
+
