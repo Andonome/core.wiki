@@ -11,7 +11,6 @@ Let's say you want a farmer.  You write down the following:
 
 \npc{Bob the Farmer}
 
-\newcommand{\humantrader}{
 \person{1}% STRENGTH
 {0}% DEXTERITY 
 {0}% SPEED
@@ -21,9 +20,8 @@ Let's say you want a farmer.  You write down the following:
 {0}% DR
 {0}% COMBAT
 {Beast Ken 1, Crafts 2}% SKILLS
-{\Dagger 3 cp in a purse}% EQUIPMENT
+{\Dagger, 3 cp in a purse}% EQUIPMENT
 {}
-}
 
 ```
 
