@@ -149,3 +149,25 @@ When making such random creatures, special attention must be paid to the bestiar
 
 `\ifnumcomp{\thechapter}{=}{\value{bestiarychapter}}{3D6sp worth of jewellery}{\thepage sp}`
 
+# Side Quests
+
+Sidequests take the place of a `\\subsection`.
+
+To start a Side Quest area called 'Desert', start the chapter with:
+
+> \\renewcommand{\sqarea}{Desert}
+
+These areas have to be only one word.
+
+After the `\\section{Encounters}`, place a Side Quest table of contents:
+
+> \\sqtoc
+
+To start a Side Quest called `Random Quest`:
+
+> \\sidequest{Random Quest}
+
+For a Side Quest part called 'Random Dragon', use the command `sqpart`, and put in a description of the Side Quest:
+
+> \\sqpart{Desert}{Random Dragon}{The characters get a stern lecture from a random dragon}
+
