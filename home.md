@@ -2,12 +2,16 @@
 
 A quickstart guide to Latex and notes on how the books are laid out:
 
+## Latex
 - [Starting with Latex and Git](dev/startup)
 - [Layout](dev/format)
-- [How monsters work](dev/npc)
 - [Making new books](dev/new_books)
-- [Latex and git](dev/lat)
+- [BIND Latex rules](dev/guide)
+
+## Git
+
 - [My git workflow](dev/git)
+- [Latex and git](dev/lat)
 
 # Game Theory
 
