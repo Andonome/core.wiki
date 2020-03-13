@@ -1,8 +1,8 @@
 # Generating Characters
  
 When writing RPGs adventures, you'll find yourself in need of NPCs.
-In ye olden days of OpenOffice, I used to copy an existing creature, change the Attributes, dutifully work out the HP (6 + Strength Bonus), then work out the XP based on the derived stats, such as HP.
-Each piece of this puzzle was rather simple, but a given character could take 5 minutes of focus, so writing adventures became quickly tedious.
+In ye olden days of OpenOffice, you had to copy an existing creature, change the Attributes, dutifully work out the HP (6 + Strength Bonus), then work out the XP based on the derived stats, such as HP.
+Each piece of this puzzle was rather simple, but a given character could take 5 minutes of focus, so writing adventures would become tedious quickly .
 
 With Latex, things are different.
 Let's say you want a farmer.  You write down the following:
