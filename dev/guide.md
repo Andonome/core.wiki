@@ -219,3 +219,22 @@ The output will produce a table like this:
 
 The top entry in the list will start at 18, and count down each time a new list item appears.
 
+## Locations
+
+Encounters are often tied to locations, which have maps.
+
+To make an entry in a map, you can use the `\mapentry` command, which makes a 'subsubsection' with a number.
+
+At the start of the section, reset the `list` counter to 0 so the `\mapentry` command can begin counting up.
+
+> \setcounter{list}{0}
+
+To make a map entry called 'The Port Cullis', you would use:
+
+> \mapentry{The Port Cullis}
+
+This would then produce the output:
+
+> (1) The Port Cullis
+
+
