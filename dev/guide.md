@@ -2,7 +2,7 @@
  
 When writing RPGs adventures, you'll find yourself in need of NPCs.
 In ye olden days of OpenOffice, you had to copy an existing creature, change the Attributes, dutifully work out the HP (6 + Strength Bonus), then work out the XP based on the derived stats, such as HP.
-Each piece of this puzzle was rather simple, but a given character could take 5 minutes of focus, so writing adventures would become tedious quickly .
+Each piece of this puzzle was rather simple, but a given character could take 5 minutes of focus, so writing adventures would become tedious quickly.
 
 With Latex, things are different.
 Let's say you want a farmer.  You write down the following:
@@ -149,7 +149,7 @@ When making such random creatures, special attention must be paid to the bestiar
 
 # Side Quests
 
-Sidequests take the place of a `\\subsection`.
+Sidequests take the place of a `\subsection`.
 
 To start a Side Quest area called 'Desert', start the chapter with:
 
@@ -209,13 +209,13 @@ List items not appearing in a region should get a simple '\&'.
 
 The output will produce a table like this:
 
-| Coast | Forest | Result |
-|:------|:-------|:-------|
-| 18    |        | Mermaids|
-| 17    |        | Fairy  |
-| 16    |   18   | Pirates |
+| Coast | Forest | Result   |
+|:------|:-------|:---------|
+| 18    |        | Mermaids |
+| 17    |        | Fairy    |
+| 16    |   18   | Pirates  |
 | 15    |   17   | Lost boys|
-|       |   16   | Indians|
+|       |   16   | Indians  |
 
 The top entry in the list will start at 18, and count down each time a new list item appears.
 
@@ -237,4 +237,5 @@ This would then produce the output:
 
 > (1) The Port Cullis
 
-
+Each new map entry increases the number by 1.
+Numbers should be placed on the map once the \\mapentry commands are complete.
