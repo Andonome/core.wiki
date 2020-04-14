@@ -2,18 +2,6 @@
 
 A quickstart guide to Latex and notes on how the books are laid out:
 
-## Latex
-
-- [Starting with Latex and Git](dev/startup)
-- [Layout](dev/format)
-- [Making new books](dev/new_books)
-- [BIND Latex rules](dev/guide)
-
-## Git
-
-- [My git workflow](dev/git)
-- [Latex and git](dev/lat)
-
 # Game Theory
 
 Notes on the game's design.
@@ -30,6 +18,18 @@ Notes on the game's design.
 - [On Generic Fantasy Systems](gen/agnosticism)
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
+
+## Latex
+
+- [Starting with Latex and Git](dev/startup)
+- [Layout](dev/format)
+- [BIND Latex rules](dev/guide)
+- [Making new books](dev/new_books)
+
+## Git
+
+- [My git workflow](dev/git)
+- [Latex and git](dev/lat)
 
 # Superfast Rules
 
