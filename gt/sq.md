@@ -20,7 +20,6 @@ If the players are in the town, the encounter should be plausible in any area of
 
 # Examples
 
-
 ## Bad Example
 
 1. The party see a dragon pull apart the village.
@@ -45,7 +44,7 @@ Besides that fact that you can't guarantee anything - even the notion that the p
 
 - The baron's keep.
 - The dragon's lair, where runes give clues about an item that can kill the dragon.
-- The hidden cottege in the woods where the mysterious old man lives.
+- The hidden cottage in the woods where the mysterious old man lives.
 
 The party can take or leave these encounters as they see fit, and the information available can come from multiple sources.
 

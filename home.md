@@ -14,6 +14,7 @@ Notes on the game's design.
 - [On Generic Fantasy Systems](gen/agnosticism)
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
+- [Mapping possible adventure styles](gen/adventures)
 
 # Development
 
