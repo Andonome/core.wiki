@@ -1,7 +1,3 @@
-# Development
-
-A quickstart guide to Latex and notes on how the books are laid out:
-
 # Game Theory
 
 Notes on the game's design.
@@ -19,7 +15,11 @@ Notes on the game's design.
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
 
+# Development
+
 ## Latex
+
+A quickstart guide to Latex and notes on how the books are laid out:
 
 - [Starting with Latex and Git](dev/startup)
 - [Layout](dev/format)
