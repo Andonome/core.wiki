@@ -9,7 +9,7 @@ Let's say you want a farmer.  You write down the following:
 
 ```
 
-\npc{Bob the Farmer}
+\npc{\M}{Bob the Farmer}
 
 \person{1}% STRENGTH
 {0}% DEXTERITY 
@@ -37,7 +37,7 @@ Note that knacks are given as a proper Latex command, because they can adjust st
 
 ```
 
-\animal{2}% STRENGTH
+\animal{\C}{2}% STRENGTH
 {-1}% DEXTERITY 
 {3}% SPEED
 {0}% WITS
@@ -58,13 +58,14 @@ NPCs labelled `\npc{\F}{Alice}` will get a heading - "(F) **Alice**".
 NPCs come with a brief note about the type of NPC they are.
 Currently there are symbols for Male, Female, Groups, Undead, and Nura.
 
-| Syntax | Symbol |
-|:---:|:----:|
-| \\M | Male |
-| \\F | Female |
-| \\G | Group |
-| \\U | Undead |
-| \\N | Nura |
+| Syntax | Symbol   |
+|:------:|:--------:|
+| \\M    | Male     |
+| \\F    | Female   |
+| \\E    | Sentient |
+| \\G    | Group    |
+| \\U    | Undead   |
+| \\N    | Nura     |
 
 More interesting NPCs can get a heading which looks like this:
 
