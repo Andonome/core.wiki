@@ -1,6 +1,6 @@
 # Ordinal Pricing and XP
 
-The XP charts are designed with *ordinal* pricing in mind, meaning little attention paid to how many ghouls you have to kill to get +1 Combat, but a lot of attention paid to the relative cost of Mana level 2, vs Combat.
+The XP charts are designed with *ordinal* pricing in mind, meaning little attention paid to how many ghouls you have to kill to get +1 Combat, but a lot of attention paid to the relative cost of Mana level 2, vs Combat +1.
 
 The broad aim is to remove 'forced purchases' which are bad.
 

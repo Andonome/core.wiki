@@ -36,7 +36,7 @@ At the festival, you can see some attractions, but the real events happen at par
 
 |                 | PCs Get a Quest |                 |
 |:----------------|:----------------|:----------------|
-| Day 0           | Encounter A     | Encounter B     |
+| Day 0           | Location A      | Location B      |
 | Day 1           | Encounter 1     |                 |
 | Day 2           | Encounter 2     |                 |
 | Day 3           | Encounter 3     |                 |
