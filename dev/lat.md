@@ -1,11 +1,11 @@
 # How to Take Courage
 
-Don't worry about screwup pushes.
+Don't worry about screw up pushes.
 Just make a new development branch, and push that out.
 If it all goes wrong, we can fix it in post.
 Just don't push to the master unless you know what you're doing.
 
-# How to Fix My Screwups
+# How to Fix My Screw ups
 
 When I started this project, I made the mistake of writing like this:
 
@@ -24,7 +24,7 @@ This way, when you alter a sentence:
 ... git will only change that one sentence, otherwise it's focussed on the whole line.
 
 
-To fix this initial screwup, every time I edit a long paragraph full of sentences, the paragraph should be broken down into lines.  So when you find:
+To fix this initial screw up, every time I edit a long paragraph full of sentences, the paragraph should be broken down into lines.  So when you find:
 
 > Gnolls like broccoli.  However, it's very expensive and gnolls are poor.
 
