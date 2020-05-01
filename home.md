@@ -24,7 +24,9 @@ A quickstart guide to Latex and notes on how the books are laid out:
 
 - [Starting with Latex and Git](dev/startup)
 - [Layout](dev/format)
-- [BIND Latex rules](dev/guide)
+- [BIND Latex characters](dev/characters)
+- [BIND Latex environments](dev/env)
+- [BIND Latex side quests](dev/sq)
 - [Making new books](dev/new_books)
 
 ## Git
