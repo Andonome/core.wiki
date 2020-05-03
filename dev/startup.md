@@ -22,13 +22,13 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 
 ## Windows
 
-This is untested, but I think it runs as follows:
-
++ Install [MiKTeX](https://miktex.org/download) to work with LaTeX.
+  * Run it as admin, so it can auto-install packages.
 + Download [git](https://git-scm.com/)
    * Choose "openssh"
    * Choose vim if you want to be an adult.
-   * "git clone git@gitlab.com:andonome/first-blood.wiki.git
-+ Install TexMaker from Windows app store, or [here](https://win10fix.com/texmaker/download/)
+
+> git clone git@github.com:Andonome/bindrpg.git
 
 # Learning Git
 
