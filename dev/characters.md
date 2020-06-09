@@ -34,8 +34,9 @@ Monsters are given in a similar way to people.
 Note that knacks are given as a proper Latex command, because they can adjust stats.
 
 ```
+\npc{\C}{Jaguar}
 
-\animal{\C}{2}% STRENGTH
+\animal{2}% STRENGTH
 {-1}% DEXTERITY 
 {3}% SPEED
 {0}% WITS
