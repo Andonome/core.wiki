@@ -72,6 +72,8 @@ More interesting NPCs can get a heading which looks like this:
 
 (M) **Charlie**
 
+Archetype: Experience
+
 Personality: Shy
 
 Mannerisms: Scratches head
@@ -80,7 +82,7 @@ Mannerisms: Scratches head
 
 You can place these headers into Latex by writing:
 
-`\NPC{\M}{Charlie}{Shy}{Scratches head}`
+`\NPC{\M}{Charlie}{Shy}{Scratches head}{Experience}`
 
 # Premade Monsters
 
