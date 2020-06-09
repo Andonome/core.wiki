@@ -15,6 +15,7 @@ Notes on the game's design.
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
 - [Mapping possible adventure styles](gen/adventures)
+- [The problem with elves and Anthropology](gen/dnd)
 
 # Development
 

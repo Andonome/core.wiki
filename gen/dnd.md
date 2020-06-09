@@ -20,14 +20,15 @@ But once again, this would be impossible.
 
 Soon after the DM's book, I picked up the *Players Guide to Elves*, which remarked that elves were "mysterious", and "inhuman" creatures.
 I was excited.
-
 Unfortunately the elves presented during the rest of the book were people with pointed ears.
 There were elf-kings and elf-farmers, elf-soldiers and elf-mages.
+
 Some years later I picked up books on Anthropology, and read about rather distant people.
 The Yanomamo could build an entire village within a day, without the use of metal.
-The Piraha had no use for phatic communication - no 'hello', or 'goodbye'.
-Further, their language had four modes; it could be hummed, spoken, yelled, or whistled.
-Both groups found it normal to wander naked.
+The Piraha had no use for phatic communication - no 'hello', or 'goodbye' - they only use factual statements, and are grammatically incapable of spreading rumours.
+One !Kung woman hunted and slew a giraffe, then dragged it home.
+All of these groups found it normal to wander naked.
+These people are presumably very boring to themselves, but from a foreign point of view they are *amazing*, unlike the elves of D&D.
 
 Overall, D&D elves were less exciting and had less range than real humans.
 This is a point I felt I needed to emphasise with BIND.
