@@ -48,3 +48,13 @@ Besides that fact that you can't guarantee anything - even the notion that the p
 
 The party can take or leave these encounters as they see fit, and the information available can come from multiple sources.
 
+# Results in Play
+
+Campaigns structured entirely around side quests can easily get a slightly confusing feel at first, as players can encounter 'Part 1', three times in a row before looping back and finding something familiar.
+These stories also tend to ramp up and up a lot as new stories enter, with very few resolutions.
+This effect continues as long as the GM feeds more side quests into the game, and can easily start to feel like a roller coaster that only goes up. 
+
+Once side quests are left to resolve, they tie together quickly, as mini-arc after mini-arc collapses together.
+
+These were my results.
+Yours may vary.
