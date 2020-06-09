@@ -48,7 +48,3 @@ Besides that fact that you can't guarantee anything - even the notion that the p
 
 The party can take or leave these encounters as they see fit, and the information available can come from multiple sources.
 
-# Problems
-
-With all these characters everywhere, it's hard to know how to structure the book.  Should all NPCs be kept at the back of the book in a long list?  In this case GMs may have difficulty reading them at the same time as the bandit followers, or the zombies they're leading.  So maybe there could be a full entry for the NPCs each time?  But then that's a lot of wasted paper, and one of the best bits about having a single NPC on the sheet is that you can cover it with notes, reminders, running Hit Point tallies, et c.
-
