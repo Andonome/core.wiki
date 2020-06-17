@@ -2,6 +2,7 @@
 
 Notes on the game's design.
 
+- [Power 19](gt/power19)
 - [Character Creation](gt/starting_characters)
 - [Story Points](gt/stories)
 - [Side Quests](gt/sq)
