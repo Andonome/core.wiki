@@ -15,7 +15,7 @@ RPG games have had a number of ways of dealing with damage.
 
 **White Wolf** ignored these problems by having most damage heal instantly, and some rare damage healing slowly.  It's a good tactic for supernatural creatures, but not appropriate for this kind of fantasy.
 
-**No Damage** was the solution for a number of RPGs, but this leaves the problem that once PCs are damaged - as dramatic as this is - they're incapacitated for the rest of the game.
+**No Healing** was the solution for a number of RPGs, but this leaves the problem that once PCs are damaged - as dramatic as this is - they're incapacitated for the rest of the game.
 Even those systems without wound penalties leave characters on the verge of death, and the sensible solution is not to play, meaning that the sensible solution isn't fun.
 
 ## Additional Problems with High Hit Points
@@ -52,6 +52,6 @@ However, priests are no longer necessary, as a full party of nothing but classic
 
 ## Fear
 
-It's hard to feel any fear of battle when sitting at the gaming table.  Fear Points can also function as a limited pool of 'courage points'.
+It's hard to feel any fear of battle when sitting at the gaming table.  Fate Points can also function as a limited pool of 'courage points'.
 With a full 15 Fate Points, characters have almost no chance of death, but once they reach 0, fleeing the battle, and letting one's companions deal with a problem becomes a tempting solution.
 

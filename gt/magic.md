@@ -32,7 +32,7 @@ So invocation is easy for a new player, but has a little scope for moving parts 
 # Magical Cookers
 
 Any magic system which allow permanent items threatens to turn a dark, or even coherent, fantasy world into a Steampunk land of fireball cookers, floating not-a-car disks, and in general strip the magic out of magic.
-The main ward against this for any campaign is to make sure nobody can generate magical effects.
+The main ward against this for any campaign is to make sure nobody can generate unlimited magical items.
 The second tactic taken here is to make the spells useless for day-to-day tasks.
 The 'Confusion' spell and 'Flame Bolt' can be impressive, but there is very little one can do with them day-to-day.
 Aldaron and Conjuration provide unfortunate exceptions here.

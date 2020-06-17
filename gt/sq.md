@@ -9,20 +9,20 @@
 
 Side Quests must be divided into two parts with very different descriptions:
 
+## Encounters
+
+Encounters must be something that can happen *to* the players anywhere in their area.
+If the players are in the town, the encounter should be plausible in any area of the town.
+
 ## Locations
 
 Locations must be fairly static, and are usually in non-obvious locations, so the party must seek them out.
-
-## Encounters
-
-Encounters must be something that can happen *to* the players anywhere in their location.
-If the players are in the town, the encounter should be plausible in any area of the town.
 
 # Examples
 
 ## Bad Example
 
-1. The party see a dragon pull apart the village.
+1. The party see a dragon tearing apart the village.
 2. When they get to its lair, they learn there's an ancient magical item which would be able to kill it.
 3. A mysterious man arrives who knows the location of the item.
 4. The party steal the item from a nearby baron.
@@ -50,7 +50,7 @@ The party can take or leave these encounters as they see fit, and the informatio
 
 # Results in Play
 
-Campaigns structured entirely around side quests can easily get a slightly confusing feel at first, as players can encounter 'Part 1', three times in a row before looping back and finding something familiar.
+Campaigns structured entirely around side quests can easily get a slightly confusing feel at first, as players can encounter 'Part 1', of three different stories  before looping back and finding something familiar.
 These stories also tend to ramp up and up a lot as new stories enter, with very few resolutions.
 This effect continues as long as the GM feeds more side quests into the game, and can easily start to feel like a roller coaster that only goes up. 
 

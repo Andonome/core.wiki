@@ -2,7 +2,7 @@
 
 The XP charts are designed with *ordinal* pricing in mind, meaning little attention paid to how many ghouls you have to kill to get +1 Combat, but a lot of attention paid to the relative cost of Mana level 2, vs Combat +1.
 
-The broad aim is to remove 'forced purchases' which are bad.
+The broad aim is to remove those 'forced purchases' which are bad.
 
 Some examples:
 
@@ -14,7 +14,7 @@ This would be a bad result, as someone used to playing a rugged warrior should n
 A fighter with Charisma -3 and a base of 15 FP would have to spend 5 XP to raise FP by 1, but would have to spend 25 XP to gain another 5 FP.
 This amounts to 5 XP per FP, and improves the number of FP healed per round.
 
-Purchasing the next level - 25 FP - costs 45 XP, so the per-unit-cost is 9.
+Purchasing the next level (25 FP) costs 45 XP, so the per-unit-cost is 9.
 At this level the system breaks a little, as characters less worried about their FP regeneration rate may be tempted to gain Charisma purely as a means of gaining FP.
 
 In conclusion, the relative cost of FP vs Charisma removes some, but not all, forced purchases.
@@ -45,4 +45,3 @@ Some will consider it quite natural that an adventurer with so much experience t
 Others will find the results distasteful.
 
 The thing to keep in mind when adjusting these values is which decisions you are forcing players into, and whether or not they would object to such decisions.
-
