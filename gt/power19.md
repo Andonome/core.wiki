@@ -14,6 +14,9 @@ They do all this throughout slowly unravelling twisted plots, introduced through
 
 The players plan, build character history, plot, scheme, and try to work out the best moves in combat, or the most optimal knack to buy next.
 
+The GM prepares a night with encounter tables and Side Quests.
+A 'main plot line' is an optional extra, as different strains of Side Quests can form their own arc.
+
 > How does your setting (or lack thereof) reinforce what your game is about?
 
 The lack of setting allows GMs to add their own worlds.
