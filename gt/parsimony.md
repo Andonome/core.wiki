@@ -9,7 +9,7 @@ The spell simply doesn't work on oneself, because you don't have any skill that 
 The spell also remains thematically consistent with a given priest's calling.
 A priest of war may gain the Combat or Projectiles Skills, and be able to raise others' Skills, while a priest focussed on learning may be able to boost others' rolls in Academics for a while.
 However, we don't need five spells here for five different deities.
-The single spell has a similar effect as having multiple, bespoke spells, but the players only need to bother reading and recording one spell.
+The single spell has the same effect as having multiple, bespoke spells, but the players only need to bother reading and recording one spell.
 
 The spell enables people to create magical items, so the system has no need of a 'hoe of gardening', and 'gloves of theft' - almost every conceivable magical item which makes people better at something naturally falls out of the same spell.
 

@@ -32,7 +32,7 @@ Once the player's asked for help, they need to *justify* the aid with a story on
 That blacksmith, willing to sell cheap weapons in a village, met the character somewhere.
 There must be some reason the fighter knows Elvish.
 Answering these questions naturally creates some backstory.
-It doesn't have to be a rivetting story - anything will suffice.
+It doesn't have to be a riveting story - anything will suffice.
 
 ## How It Helps
 
@@ -58,6 +58,6 @@ Story Points have also ended up as a limited store of *Deus Ex Machina*s.
 When the group finds itself in a troubling spot in the campaign, they can gain rest and aid from old friends, but have a limited stock of help.
 
 Finally, Story Points provide legitimacy to the old trope of the loner characters so many players like to play.
-The stoic loner isn't failing to engage in the campign, but simply 'saving' Story Points.
+The stoic loner isn't failing to engage in the campaign, but simply 'saving' Story Points.
 The rest of the group may have spent all their Story Points in the first three sessions in order to gain various benefits, while another has saved theirs for a special occasion, perhaps waiting for a dramatic time to dump every piece of backstory in a single grand opening.
 

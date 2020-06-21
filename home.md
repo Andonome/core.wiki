@@ -9,6 +9,7 @@ Notes on the game's design.
 - [Fate Points](gt/fp)
 - [Magic](gt/magic)
 - [XP](gt/xp)
+- [Parsimony](gt/parsimony)
 
 # Rants
 
