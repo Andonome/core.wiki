@@ -62,8 +62,8 @@ Currently there are symbols for Male, Female, Groups, Undead, and Nura.
 | \\M    | Male     |
 | \\F    | Female   |
 | \\E    | Sentient |
-| \\G    | Group    |
-| \\U    | Undead   |
+| \\T    | Group    |
+| \\D    | Undead   |
 | \\N    | Nura     |
 
 More interesting NPCs can get a heading which looks like this:
