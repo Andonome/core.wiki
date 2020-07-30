@@ -1,7 +1,7 @@
 > What is your game about?
 
 Thematically?  A small band of adventurers exploring a dangerous landscape.
-This zero-to-hero, or possibly more 'murder hobo' to saga.
+This is zero-to-hero, or possibly more 'murder hobo' to saga.
 
 Mechanically? The game is about speed.
 

@@ -1,6 +1,7 @@
 # Magical Theory
 
-A lot of spells default to being a magic gun.  The idea here is not to discourage that, but to lump most of it into the *Invocation* Sphere, and have the other perform more interesting and flexible effects.
+A lot of spells in a lot of system default to being a magic gun.
+The idea here is not to discourage that, but to lump most of it into the *Invocation* Sphere, and have the other perform more interesting and flexible effects.
 
 # Mechanics
 
