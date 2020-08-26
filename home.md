@@ -2,14 +2,14 @@
 
 Notes on the game's design.
 
-- [Power 19](gt/power19)
-- [Character Creation](gt/starting_characters)
+- [Parsimony](gt/parsimony)
 - [Story Points](gt/stories)
+- [Character Creation](gt/starting_characters)
 - [Side Quests](gt/sq)
 - [Fate Points](gt/fp)
 - [Magic](gt/magic)
 - [XP](gt/xp)
-- [Parsimony](gt/parsimony)
+- [Power 19](gt/power19)
 
 # Rants
 
