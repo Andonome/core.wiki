@@ -1,18 +1,35 @@
+Side Quests are a way to lay out stories and create campaigns from many smaller parts which weave together.
+
 # Main Goals
 
 - Allow GMs to operate with a minimum of preparation.
 - Make sure play can be split into very small chunks, so games can begin and end quickly.
 - Easy foreshadowing.
-- Make campaigns modular.
+- Make campaigns modular, so stories can be added easily.
 
 # Structure
 
-Side Quests must be divided into two parts with very different descriptions:
+Side Quests divide a campaign's space into areas - perhaps 'Town', 'Desert', and 'Sea', or 'Mountains', 'Underground', and 'Wastelands'.
+Each Side Quest is made of 2 or more encounters which can take place anywhere within an area.
+
+For example:
+
+1. (Town) The party find a foreigner about to be hanged on the charges of being a foreign spy.
+1. (Villages) Foreign spies hide nearby and watch the party. They attack, if confronted.
+1. (Villages) The party discover a large army marching towards the town.
+
+The initial two parts provide foreshadowing for the last, but no part depends on what comes before it.
+
+Side Quests can have two parts with very different descriptions:
 
 ## Encounters
 
 Encounters must be something that can happen *to* the players anywhere in their area.
 If the players are in the town, the encounter should be plausible in any area of the town.
+
+Some Side Quest encounters also reference the Side Quest below.
+You might want to throw in a rumour about something happening, but that's not much fun, so have the rumour drop into whatever event happens below.
+You might also want the players to get attacked, while they're doing something else, so have that encounter play out with whatever comes next - the players might end up fighting two battles at once!
 
 ## Locations
 
@@ -51,10 +68,18 @@ The party can take or leave these encounters as they see fit, and the informatio
 # Results in Play
 
 Campaigns structured entirely around side quests can easily get a slightly confusing feel at first, as players can encounter 'Part 1', of three different stories  before looping back and finding something familiar.
-These stories also tend to ramp up and up a lot as new stories enter, with very few resolutions.
-This effect continues as long as the GM feeds more side quests into the game, and can easily start to feel like a roller coaster that only goes up. 
-
-Once side quests are left to resolve, they tie together quickly, as mini-arc after mini-arc collapses together.
+These stories ramp up, giving a feeling of impending *something*, before resolutions inevitably start to kick in.
+The players find more and more familiar material running into them at every turn.
 
 These were my results.
 Yours may vary.
+
+# Rules for Making Side Quests
+
+- If the PCs need to hunt for something, that's an area, and not an encounter.
+- Places can be encounters too. Just put an encounter down as 'you find a wizard's shop in town', or 'you see a fortress in the forest'. These areas only get a real location *after* they are encountered.
+- Side Quest encounters should not depend on the Side Quests which go before them, *but*
+   - it's okay to have a Side Quest suddenly fail in part 1, because you should have lots of Side Quests.
+   - changing what happens with Side Quests depending on what went before is fine.
+- Side Quests can reference the next Side Quest in the area, but don't do that too much, or it's a mess.
+
