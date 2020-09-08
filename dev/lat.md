@@ -5,6 +5,8 @@ Just make a new development branch, and push that out.
 If it all goes wrong, we can fix it in post.
 Just don't push to the master unless you know what you're doing.
 
+For a video overview of the workflow, go [here](https://peertube.linuxrocks.online/videos/watch/2f73301a-81e9-4a83-bfe6-abdb27100be1).
+
 # How to Fix My Screw ups
 
 When I started this project, I made the mistake of writing like this:
