@@ -16,7 +16,9 @@ To start a Side Quest called `Random Quest`:
 
 For a Side Quest part called 'Random Dragon', use the command `sqpart`, and put in a description of the Side Quest:
 
-> \\sqpart{Desert}{Random Dragon}{The characters get a stern lecture from a random dragon}
+> \sqpart{Desert}% AREA
+> {Random Dragon}% NAME
+> {The characters get a stern lecture from a random dragon}% SUMMARY
 
 This Side Quest part will act as a 'subsubsection'.
 
