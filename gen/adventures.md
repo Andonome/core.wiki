@@ -49,16 +49,22 @@ When reading, it seemed to just end with a flaccid absence, but when playing the
 # Side Quests
 
 The Side Quest system in the game is mostly based on 'The Festival' approach, with events coming *at* the players, rather than any notion that players might be required to get somewhere on time.
-The various plot-lines are basically multiple stages, and every stage has a line-up coming.
+Various small plots are mixed together, and each part of a plot is placed in a different area.
+The areas are important, because players must be free to wander different places.
+'A', 'B', and 'C', could be 'Desert', 'Sea' and 'Town', or any other large areas.
 
+| Area A          | Area B          | Area C          |
+|:----------------|:----------------|:----------------|
+| Encounter A 1   | Encounter B 1   | Encounter C 1   |
+| Encounter B 2   | Encounter A 2   | Encounter C 2   |
+| Encounter A 3   | Encounter B 3   | Encounter C 3   |
+| Encounter A 4   | Encounter D 2   | Encounter D 3   |
+| Encounter D 1   | Encounter E 1   | Encounter E 2   |
 
-| Day             | Area A          | Area B          | Area C          |
-|:----------------|:----------------|:----------------|:----------------|
-| (Setup)         | Location A      | Location B      | Location C      |
-| Day 1           | Encounter A 1   | Encounter B 1   | Encounter C 1   |
-| Day 2           | Encounter A 2   | Encounter B 2   | Encounter C 2   |
-| Day 3           | Encounter A 3   | Encounter B 3   | Encounter C 3   |
-| Day 4           | Encounter A 4   | Encounter B 4   | Encounter C 4   |
-| Day 5           | Encounter A 5   | Encounter B 5   | Encounter C 5   |
+If the players enter area A, they get encounter A, part 1.
+After this the next available 'part 1' is Encounter D, part 1, so that's what they get.
+If, on the other hand, they enter Area B, they'll get encounter B, part 1, then the second part of encounter A (which they already started).
+This means B2 is active, as well as A3.
 
+The whole tends to be a lot of foreshadowing, and players saying 'remember he's from that time when...'.
 
