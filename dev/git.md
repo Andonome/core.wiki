@@ -20,7 +20,7 @@ All images should be svg, as it's parsed as text.
 
 ## Master Merges
 
-Clean the `dev` branch and make sure there are no formatting errors, such as wonky tables, or ugly whitespace cause by those tcolorboxes jumping about, then merge to master.
+Clean the `dev` branch and make sure there are no formatting errors, such as wonky tables, or ugly whitespace caused by those tcolorboxes jumping about, then merge to master.
 Once the push goes through the book's automatically compiled in the gitlab pipe.
 
 A few things to check are:
