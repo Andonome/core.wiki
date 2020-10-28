@@ -31,6 +31,9 @@ Some Side Quest encounters also reference the Side Quest below.
 You might want to throw in a rumour about something happening, but that's not much fun, so have the rumour drop into whatever event happens below.
 You might also want the players to get attacked, while they're doing something else, so have that encounter play out with whatever comes next - the players might end up fighting two battles at once!
 
+In all cases, if the Side Quest expects the PCs to interact with an NPC, that NPC's stat block should be printed within 1 page of the encounter rather than referenced.
+E.g. if the PCs will encounter a necromancer flanked by ghouled ogres, both the necromancer's and undead ogres' stat blocks should be presented immediately.
+
 ## Locations
 
 Locations must be fairly static, and are usually in non-obvious locations, so the party must seek them out.
