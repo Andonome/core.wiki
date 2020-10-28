@@ -55,10 +55,11 @@ Besides that fact that you can't guarantee anything - even the notion that the p
 ### Encounters
 
 1. The party arrive at a village, newly decimated by a dragon.
-2. The party meet a mysterious man who will trade the location of a magical item for a service.
-3. The party get hired by a baron to accompany him on a journey to town.  They don't know he's extra paranoid because he's carrying a magical item with him.
-4. The party are somewhere in the villages when the dragon attacks.
-5. The mysterious man is declared an outlaw for trying to kill the baron.
+2. The party stumble upon a cottage, where there is a mysterious man who will trade the location of a magical item for a service.
+3. The party get hired by a baron to accompany him on a journey to town.  They don't know he has a magical dragon-killing item.
+4. The party are somewhere in the villages when the dragon attacks, then flees if injured.
+5. The mysterious man is declared an outlaw for trying to kill the baron (but in fact tried to rob him for the item).
+6. The party stumble upon the mysterious man.
 
 ### Locations
 
