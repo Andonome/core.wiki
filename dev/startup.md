@@ -24,6 +24,7 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 
 + Install [MiKTeX](https://miktex.org/download) to work with LaTeX.
   * Run it as admin, so it can auto-install packages.
++ Install [Inkscape](https://inkscape.org/release/1.0.1/windows/) if you're downloading anything but the core book.
 + Download [git](https://git-scm.com/)
    * Choose "openssh"
    * Choose vim if you want to be an adult.
