@@ -12,11 +12,7 @@ If you want to join, but you're not sure how to get started:
 
 > cd core
 
-> ./autocompile.sh
-
-<!--
-I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if you can.
--->
+> make
 
 ### Debian
 
@@ -26,7 +22,7 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 
 > cd core
 
-> ./autocompile.sh
+> make
 
 ## Windows
 
@@ -37,7 +33,7 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 + File > Clone > URL
 + Paste in `git@gitlab.com:bindrpg/core.git`
 + If you are downloading anything but the core book, you will need the svg images translated to pdf.
-   * Either download them from the wiki of that project, or
+   * Either download them from the wiki of that project, then unzip them or
    * Find out how to make these images in Windows, then let me know how.
 + Go to the project's folder in Documents\Github\
 + Open main.tex with MiKTeX
