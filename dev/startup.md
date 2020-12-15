@@ -10,6 +10,10 @@ If you want to join, but you're not sure how to get started:
 
 > git clone git@gitlab.com:bindrpg/core.git
 
+> cd core
+
+> ./autocompile.sh
+
 <!--
 I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if you can.
 -->
@@ -20,16 +24,24 @@ I can't figure out how to get pifonts working on Void Linux.  Gimme a shout if y
 
 > git clone git@gitlab.com:bindrpg/core.git
 
+> cd core
+
+> ./autocompile.sh
+
 ## Windows
 
 + Install [MiKTeX](https://miktex.org/download) to work with LaTeX.
   * Run it as admin, so it can auto-install packages.
-+ Install [Inkscape](https://inkscape.org/release/1.0.1/windows/) if you're downloading anything but the core book.
-+ Download [git](https://git-scm.com/)
-   * Choose "openssh"
-   * Choose vim if you want to be an adult.
-
-> git clone git@github.com:Andonome/bindrpg.git
++ Download [git](https://central.github.com/deployments/desktop/desktop/latest/win32)
++ Set up the Github app with the exact same username and email as your git account (whether Gitlab or Github)
++ File > Clone > URL
++ Paste in `git@gitlab.com:bindrpg/core.git`
++ If you are downloading anything but the core book, you will need the svg images translated to pdf.
+   * Either download them from the wiki of that project, or
+   * Find out how to make these images in Windows, then let me know how.
++ Go to the project's folder in Documents\Github\
++ Open main.tex with MiKTeX
++ Press the green 'play' button.
 
 # Learning Git
 
@@ -49,7 +61,7 @@ Tell git you've made changes:
 
 > git add -A
 
-Explain what you did in a few words, e.g. `add new aldaron spell`.
+Explain what you did in a few words, e.g. `add new aldaron spell`, with a commit message:
 
 > git commit
 
