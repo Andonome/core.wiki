@@ -36,6 +36,7 @@ A quickstart guide to Latex and notes on how the books are laid out:
 
 - [My git workflow](dev/git)
 - [Latex and git](dev/lat)
+- [FOSS development](dev/foss)
 
 # Superfast Rules
 
