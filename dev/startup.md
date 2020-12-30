@@ -6,7 +6,7 @@ If you want to join, but you're not sure how to get started:
 
 ### Arch Linux
 
-> sudo pacman -S texlive-most inkscape git
+> sudo pacman -S texlive-most inkscape git git-lfs
 
 > git clone git@gitlab.com:bindrpg/core.git
 
@@ -16,7 +16,7 @@ If you want to join, but you're not sure how to get started:
 
 ### Debian
 
-> sudo apt install texlive-full inkscape git
+> sudo apt install texlive-full inkscape git git-lfs
 
 > git clone git@gitlab.com:bindrpg/core.git
 
