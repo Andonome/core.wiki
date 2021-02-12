@@ -1,6 +1,6 @@
 # Files
 
-The look and feel of the book is determined by the file 'preamble.tex'.
+The look and feel of the book is determined by the file 'bind.sty'.
 Remember that a single file is used for all works, so changes to it must be compatible with both the BIND core book, and Adventures in Fenestra.
 
 If any other books emerge, they shouldn't touch the preamble directly - requests should be put in to change it in the BIND git.
