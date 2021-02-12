@@ -1,5 +1,15 @@
 # Text Types
 
+## The Front Page
+
+The front page has the form
+
+```
+\frontpage{Title}%
+	{path/to/image.jpg}%
+	{Subtext}
+```
+
 ## Boxtex
 
 Sometimes you want to introduce an example of what to read out to players:
