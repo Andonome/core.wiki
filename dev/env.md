@@ -120,3 +120,17 @@ This would then produce the output:
 Each new map entry increases the number by 1.
 Numbers should be placed on the map once the \\mapentry commands are complete.
 
+## Pictures
+
+We have the following four commands:
+
+`\pic{path/to/image}{label{bobTheDragon}}`
+
+`\\sidepic{path/to/image}{label{bobTheDragon}}`
+
+`\toppic{path/to/image}{label{bobTheDragon}}`
+
+`\bottompic{path/to/image}{label{bobTheDragon}}`
+
+The image's extension can be either `jpg` or (preferrably) `svg`, but the extension itself is not written.
+
