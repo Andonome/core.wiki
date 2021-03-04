@@ -99,8 +99,8 @@ If not, at least you can fix your own, because this thing is open source, so you
 
 No, not really.
 They just put the words 'open' in there or talk about community, but if you can't find *and use* the source files to make a document then it's not open *source*.
-I know Fate Core say they're open source, but the basic files you get is some .rtf document with nothing but words.
-That's not the source file one uses to make the Fate Core book with all those images.
+I know Fate Core and OpenD6 have an open source reputation, but they don't actually provide any source files.
+They just say you're allowed to publish adventures for their core books, and they're just doing that so people buy more of their core books.
 
 The very few RPGs which genuinely have shared their source documents are extremely new, or incomplete.
 
