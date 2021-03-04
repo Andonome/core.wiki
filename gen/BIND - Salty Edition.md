@@ -60,20 +60,6 @@ If you get to assign some points, then an optimized fighter will use Intelligenc
 But fine - if you want to define your own stats, go ahead.
 Set your Attributes to 0, then you can take one dump-stat by setting an Attribute to -1 and getting back 5XP in return.
 
-> That other player got better stats.
-> I'm on Dexterity -2, but they're on +3!
-
-That's right, but there are a number of reasons not to worry about it.
-
-Firstly, the difference between those two positions is about 50XP.
-By the time everyone gathers 400XP, that's going to seem like a much smaller difference.
-
-Secondly, negatives only matter when you rely on an Ability.
-If your mage has a Charisma penalty of -3, that won't affect spell-casting.
-
-Lastly - Attributes have a fairly limited relationship with the number of actions you take each turn.
-Characters with higher Attributes than you may get a grander effect, but everyone will still end up with about 3 actions per turn.
-
 ## Choose a Concept
 
 Select a basic concept for the character, like 'fighter', 'burglar', 'noble', or whatever.
