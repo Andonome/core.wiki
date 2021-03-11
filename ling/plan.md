@@ -1,13 +1,15 @@
-# Overview
+# Languages Overview
 
-Maybe some conlangs?
-
-One conlang per region.
-
-| Region | Language    |
-|:-------|:------------|
-|Quennome| Quenya      |
-|Bearded Mountains | Lojban |
-| All    | Trade Tongue|
-
+| People              | Language      |
+|:--------------------|:--------------|
+|  All                | Trade Tongue  |
+|  Lower classes      | Polari        |
+|  Upper classes      | Quenya        |
+|  Quennome           | Quenya        |
+|  Mt Arthur          | Toki Ma       |
+|  Pebbles            | Toki Ma       |
+|  Whiteland          | Toki Ma       |
+|  The Shale          | Lojban        |
+|  Eastlake           | Lojban        |
+|  Libery             | Lojban        |
 
