@@ -5,9 +5,12 @@ However, writing such a backstory isn't everyone's cup of tea.
 Players writing their own backstory face the possibility of being hemmed in by the limits of an existing world, or trying to write within those confines without really knowing what those confines are.
 Players might start to wonder at this point how much research they're meant to do, and we haven't even started the game.
 
-Once the game has started, we face the even greater dangers of listening to others' backstories.
-This isn't meant to disparage players' writing - it's a tough job to write anything compelling, and writing with the added restrictions of an RPG can be a serious task.
-But this tough challenge, given to everyone at the table, means that we're bound to get some nose-dives, which can either go impotently unread, or else stall the game in transit as someone explains why their character's 'the paranoid type' or whatever.
+The plethora of terrible TSR-based crappy fantasy novels are a testament to how difficult it is to write compelling stories within the constraints of an existing RPG world.
+The fact that so many novels fail to clearly follow the rules of the game further emphasise how impossible good writing in this area is, even with a salary.
+Expecting players to complete this task well is madness.
+
+Once the game has started, we then get players' botched attempts at this impossible task.
+This isn't meant to disparage players' writing - the problem lies in the task, not the players - but the results still bore everyone at the table.
 
 Behind the GM's board, the challenges are far worse.
 This poor soul has to listen to all these stories and amalgamate them into the current campaign, giving life to NPCs the players dreamed up.
@@ -52,7 +55,7 @@ The GM also loses worries about one character's backstory gaining the spotlight 
 Everyone has 5 Story Points, so anyone can spend them as they please.
 And if one player decides to drop the lot on gaining military aid and a language in session 1, while others slowly add their backstory, one point at a time, over the next five sessions, then both are legitimate choices.
 
-# Fringe Benfits
+# Fringe Benefits
 
 Story Points have also ended up as a limited store of *Deus Ex Machina*s.
 When the group finds itself in a troubling spot in the campaign, they can gain rest and aid from old friends, but have a limited stock of help.
