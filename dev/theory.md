@@ -20,5 +20,5 @@ The final solution was to use pseudo-random characters.
 The 'random' numbers they use are pulled from environmental variables, such as page numbers, or whether or not the current chapter is an even number.
 This means that you can compile the document 100 times and get the same character on the page each time, but every time you add a `\dragon`, you will get a brand new dragon.
 
-Have a look through the monsters.tex file from *Adventures in Fenestra* and you'll see a list of available monsters.  Some randomize, others don't.
+Have a look through the monsters.tex file from *Adventures in Fenestra* and you'll see a list of available monsters.
 
