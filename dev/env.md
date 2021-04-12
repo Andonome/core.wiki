@@ -134,3 +134,10 @@ We have the following four commands:
 
 The image's extension can be either `jpg` or (preferrably) `svg`, but the extension itself is not written.
 
+The \\sidepic command can also take an optional argument for how big it is.
+
+
+`\\sidepic[3]{path/to/image}{label{bobTheDragon}}`
+
+
+This makes an image which is 30% the size of the text column, while writing '7' would make an image 70% the size of the text column.
