@@ -7,7 +7,7 @@ The idea here is not to discourage that, but to lump most of it into the *Invoca
 
 Spells with a numerical content, such as Damage, a Strength Bonus, et c., default to having a number equal to the spell level plus the caster's Intelligence.
 
-Anything dealing with space, such as affecting a number of areas, or making a large items, defaults to affecting a number equal to the spell's rating plus the caster's Wits bonus.
+Anything dealing with space, such as affecting a number of areas, or making a large items, defaults to affecting a number equal to the spell's level plus the caster's Wits bonus.
 
 Broadly, spell levels should have a number of spells inversely proportional to their usefulness.  Damaging an enemy is a very useful spell, so Invocation has only a few spells at each level.  Conversely, Aldaron's level 2 has a massive number of spells, most of which will only be useful in a few situations.
 
