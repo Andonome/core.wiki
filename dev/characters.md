@@ -139,13 +139,14 @@ You can place these headers into Latex by writing:
 
 ## Undead
 
+- \\ghoul
 - \\ghast
 - \\demilich
 - \\lich
 
 # The Bestiary Exception
 
-When making such random creatures, special attention must be paid to the bestiary.  Elves cannot be listed as having '50sp' in the bestiary just because they're on page 50, so you'll notice that listed monsters say that if the current chapter is the bestiary, the gold listed must be `2D6+4cp` or some other random amount the GM can roll at the time.
+When making such random creatures, special attention must be paid to the bestiary.  Elves cannot be listed as having '50sp' in the bestiary, because not all elves have exactly 50sp so you'll notice that listed monsters say that if the current chapter is the bestiary, the gold listed must be `2D6+4cp` or some other random amount the GM can roll at the time.
 
 `\ifnumcomp{\thechapter}{=}{\value{bestiarychapter}}{3D6sp worth of jewellery}{\thepage sp}`
 
