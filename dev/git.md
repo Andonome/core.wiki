@@ -2,16 +2,10 @@
 
 I think my git workflow's pretty standard, but just to be explicit:
 
-For minor corrections, I work on the `dev` branch.
+I normally work on the `dev` branch.  Commits here should compile fine.
 
-For anything else, I make a branch, then from that branch:
-
-> git merge dev
-
-Sort out problems, then merge from `dev` to the branch.
-If there are formatting problems, it doesn't matter.
-
-Every so often I pretend I'll do spelling corrections on its own branch, but in practice I just do them as I go, and lump them in with other commits.
+If unsure about a change, or working on a rules change (which requires many edits across files) a new branch is created.
+All changes which affect other projects (such as Adventures in Fenestra) should have their own branch with the same name, to later merge into the `dev` branch.
 
 ## Text Only
 
@@ -36,11 +30,4 @@ The config directory's a subtree, so:
 
 1. No git commit should reference the `config` directory and others.
 1. Attention should be taken to ensure changes there won't adversely affect other projects.
-
-# Openness
-
-It's a small project, so I'll just make everyone a maintainer with full access to everything.
-So you can push to the master branch, but also don't do that unless you know what you're doing.
-If you're unsure, just make a branch and work there.
-I'll sort any mistakes out.
 
