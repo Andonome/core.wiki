@@ -31,6 +31,7 @@ A quickstart guide to Latex and notes on how the books are laid out:
 - [BIND Latex environments](dev/env)
 - [BIND Latex side quests](dev/sq)
 - [Making new books](dev/new_books)
+- [Why the GPL](dev/licensing)
 
 ## Git
 
