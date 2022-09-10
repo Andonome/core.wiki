@@ -3,7 +3,7 @@
 So why use the GNU Public Licence (made for coders), when books usually use the Creative Commons licence?
 
 Well firstly, BIND *is* code.
-It's not complicated code, but technically speaking the book is coded, even if that 'code' is just a bunch of sentences.
+It's not normal code, but technically speaking the book is coded, even if that 'code' is just a bunch of sentences.
 
 This code is what I care about, so it's what is licensed.
 A Creative Commons licence wouldn't cover the functions used to create goblin stats, or the way the borders are composed, or how the images are layered.
