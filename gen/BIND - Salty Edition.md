@@ -21,7 +21,7 @@ Fantasy RPGs just say the magical word 'elf', and you already understand a boat-
 I'm giving you a game with elves specifically because I don't want to talk about elves all day - I want to hand over the tools for a fun game.
 
 And don't tell me anyone's tired of fantasy - it's the genre that's been around forever, and by far the most popular genre in RPGs.
-People aren't over Fantasy, so shut up and eat your +1 hobbits.
+People aren't over Fantasy, so shusht and eat your +1 hobbits.
 
 ## Character Creation
 
@@ -122,22 +122,13 @@ You're about to see what a tactical RPG is like.
 No, there aren't.
 
 Take White Wolf for example.
-It might seem like there are loads of combat options there, so it's 'crunchy'.
-You might think a combat veteran is going to make an informed decision about whether to use a headshot or not, or go for one of the many other manoeuvres in the core book.
+It looks like you make the choice of doing a head-shot or a normal attack, but a little Maths shows that the head-shot deals less damage on average, so the choice is really an illusion.
 
-But the fact of the matter is that if you're rolling 4 or more dice then you should not go for a headshot, because it'll just decrease your average damage.
-Conversely, if you're rolling 3 or fewer dice, you should always go for a headshot.
+New editions of D&D might seem to give you more options than 'I hit them with my axe', with a once-per-fight-super-barbarian-power-attack, but the best choice is always to use it on the biggest creature, or the first creature if they're all the same.
+
+It's just 'I hit it with my axe', but with  extra steps.
 
 Nobody's figuring out these calculations on the fly - the only challenge here is sitting down with a calculator and figuring out which buttons are best, and then you push those same buttons forever.
-
-The basic problem here is confusing crunch, or 'lots of rules and options', with tactics.
-You're better of thinking of tactics as something without a *Fixed Strategy Nash Equilibrium*.
-Simply put - the best strategy must depend upon what your opponent might do.
-
-With D&D, when you face 15 goblins, you should hit them with your axe.
-If they decide to flank you, you should hit them with your axe.
-If they're about to run away, you should hit them with your axe.
-
 Whether you handle this with 1 rule or 10, one dice-roll or 100 dice-rolls, it's not tactical, because nothing they do matters to you, and nothing you do matters to them.
 
 We do things differently here.
@@ -146,12 +137,12 @@ The goblins are attacking:
 - Their best shot is to all move forward and attack the mage, because he can cast area-of-effect spells.
 - That means *your* best move, is to move to guard the mage.
 - However, once you do that, you know that the goblins would be better off attacking the party thief, so they will move towards him, and not the mage.
-- A goblin attacks, so you can focus on defence and lose your Initiative, or recklessly attack back.
+- A goblin attacks, so you can focus on defence (thereby losing your Initiative), or recklessly attack back.
 - When you get a chance to attack, you charge at them and get a better chance of hitting, but leaving yourself more exposed, meaning goblins might switch to attacking you rather than that thief.
 
 And so on and on it goes, the eternal question of 'what will the enemy do next?'.
 
-It's *real options*, rather than complexity, which makes combat interesting.
+It's *interaction*, rather than complexity, which makes combat interesting.
 
 ## Now for the trip to the temple of the goddess Ohta
 
