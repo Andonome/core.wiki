@@ -13,6 +13,7 @@ Notes on the game's design.
 
 # Rants
 
+- [Why the GPL](dev/licensing)
 - [On Generic Fantasy Systems](gen/agnosticism)
 - [Faff in Games](gen/faff)
 - [Why Systems Matter](gen/systems)
@@ -31,7 +32,6 @@ A quickstart guide to Latex and notes on how the books are laid out:
 - [BIND Latex environments](dev/env)
 - [BIND Latex side quests](dev/sq)
 - [Making new books](dev/new_books)
-- [Why the GPL](dev/licensing)
 
 ## Git
 
