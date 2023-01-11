@@ -1,6 +1,6 @@
 # Ordinal Pricing and XP
 
-The XP charts are designed with *ordinal* pricing in mind, meaning little attention paid to how many ghouls you have to kill to get +1 Combat, but a lot of attention paid to the relative cost of Mana level 2, vs Combat +1.
+The XP charts are designed with *ordinal* pricing in mind, meaning little attention paid to how many ghouls you have to kill to get +1 Combat, but a lot of attention paid to the relative cost of Invocation level 2, vs Combat +1.
 
 The broad aim is to remove those 'forced purchases' which are bad.
 
@@ -36,7 +36,7 @@ However, these properties will not necessarily inconvenience any players, as cha
 
 ## Fate Points vs Strength
 
-When a character with a negative Strength gains a base of 25 FP, it is cheaper to increase Strenght, in order to increase HP, than it is to gain further FP.
+When a character with a negative Strength gains a base of 25 FP, it is cheaper to increase Strength, in order to increase HP, than it is to gain further FP.
 
 ## General Conclusion
 
