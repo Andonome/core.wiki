@@ -1,9 +1,9 @@
 If you want to make your own Side Quests, adventures, or whatever, it's pretty simple.
 Make a new git repo for your work, then:
 
-> git subtree add -P config https://gitlab.com/bindrpg/config master
+> git submodule add https://gitlab.com/bindrpg/config config
 
-> cp config/LICENCE.md config/main.tex .
+> cp config/main.tex .
 
 You can pull in remote changes to the configs with:
 
@@ -16,9 +16,10 @@ If you want to reference an external book, such as the core book, add this comma
 > \externalRefrent{core}
 
 The name of the project should be the default git name, so the core book is 'core', and 'Adventures in Fenestra' is 'aif'.
+Both repositories should be in the same repo, so if you make `myRPG`, then the directory contents should include `core` and `myRPG` for cross-referencing to work properly.
 
 After this, you can write:
 
-> See the core book, \autoref{fate_points} for Fate Points.
+> See the core book, \pageref{fate_points} for Fate Points.
 
 ...and that reference to the core book will be made automatically.
